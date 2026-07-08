@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Happy Birthday Kanika ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#080010,#1d002c,#ff4d8d);
+
+overflow-x:hidden;
+
+color:white;
+
+}
+
+.loading{
+
+position:fixed;
+
+width:100%;
+
+height:100vh;
+
+background:#000;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+font-size:40px;
+
+animation:hide 4s forwards;
+
+}
+
+@keyframes hide{
+
+100%{
+
+opacity:0;
+
+visibility:hidden;
+
+}
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:65px;
+
+font-family:"Great Vibes",cursive;
+
+color:#ff7eb6;
+
+text-shadow:0 0 30px hotpink;
+
+animation:glow 2s infinite;
+
+}
+
+.hero h2{
+
+margin-top:20px;
+
+font-size:24px;
+
+font-weight:300;
+
+}
+
+@keyframes glow{
+
+50%{
+
+text-shadow:0 0 60px deeppink;
+
+}
+
+}
+
+.btn{
+
+margin-top:40px;
+
+padding:18px 45px;
+
+border-radius:50px;
+
+background:#ff2e7a;
+
+font-size:20px;
+
+border:none;
+
+color:white;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.1);
+
+background:#ff0066;
+
+}
+
+.hearts{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+top:0;
+
+left:0;
+
+overflow:hidden;
+
+pointer-events:none;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:30px;
+
+animation:fall linear infinite;
+
+}
+
+@keyframes fall{
+
+0%{
+
+transform:translateY(-10vh);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh);
+
+opacity:0;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="loading">
+
+❤️ Loading Your Surprise ❤️
+
+</div>
+
+<div class="hearts"></div>
+
+<section class="hero">
+
+<h1>Happy Birthday Kanika ❤️</h1>
+
+<h2>Every heartbeat of mine whispers your name...</h2>
+
+<button class="btn" onclick="nextPage()">
+
+Open My Heart ❤️
+
+</button>
+
+</section>
+
+<script>
+
+const hearts=document.querySelector(".hearts");
+
+for(let i=0;i<80;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=5+Math.random()*5+"s";
+
+h.style.animationDelay=Math.random()*5+"s";
+
+hearts.appendChild(h);
+
+}
+
+function nextPage(){
+
+window.scrollTo({
+
+top:window.innerHeight,
+
+behavior:"smooth"
+
+});
+
+}
+
+</script>
+<!-- PASSWORD SECTION -->
+
+<section id="passwordPage" style="height:100vh;display:flex;justify-content:center;align-items:center;flex-direction:column;background:#000;">
+
+<h1 style="font-family:'Great Vibes',cursive;font-size:55px;color:#ff5fa2;">
+Only For Kanika ❤️
+</h1>
+
+<p style="margin:20px;font-size:20px;">
+Enter Our Special Date
+</p>
+
+<input
+id="pass"
+type="password"
+placeholder="DDMMYYYY"
+style="
+padding:15px;
+width:250px;
+border-radius:30px;
+border:none;
+text-align:center;
+font-size:18px;
+outline:none;
+">
+
+<button class="btn" onclick="checkPassword()">
+Unlock My Heart ❤️
+</button>
+
+<p id="wrong" style="color:#ff4d6d;margin-top:20px;"></p>
+
+</section>
+
+
+<!-- LETTER INTRO -->
+
+<section id="intro"
+
+style="
+
+min-height:100vh;
+
+padding:70px 25px;
+
+display:none;
+
+background:linear-gradient(180deg,#18001f,#350038);
+
+">
+
+<h1
+
+style="
+
+font-family:'Great Vibes',cursive;
+
+font-size:60px;
+
+text-align:center;
+
+margin-bottom:40px;
+
+color:#ff80bf;
+
+">
+
+Dear Kanika ❤️
+
+</h1>
+
+<p
+
+id="typing"
+
+style="
+
+font-size:22px;
+
+line-height:45px;
+
+max-width:900px;
+
+margin:auto;
+
+text-align:center;
+
+">
+
+</p>
+
+</section>
+
+
+<script>
+
+function checkPassword(){
+
+let p=document.getElementById("pass").value;
+
+if(p=="12042025"){
+
+document.getElementById("passwordPage").style.display="none";
+
+document.getElementById("intro").style.display="block";
+
+typeWriter();
+
+}
+
+else{
+
+document.getElementById("wrong").innerHTML="Wrong Password 💔";
+
+}
+
+}
+
+
+const text=
+
+`Happy Birthday My Love ❤️
+
+Aaj ka din duniya ke liye sirf ek birthday hai...
+
+Lekin mere liye...
+
+Ye woh din hai jis din meri duniya is duniya me aayi thi.
+
+Thank you meri life me aane ke liye...
+
+Thank you mujhe itna pyaar dene ke liye...
+
+Thank you meri care karne ke liye...
+
+Main shayad words me kabhi bata hi nahi sakta...
+
+Ki tum meri life me kitni important ho...
+
+Every heartbeat of mine...
+
+Belongs to you...
+
+Forever... ❤️`;
+
+
+
+let i=0;
+
+function typeWriter(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typeWriter,45);
+
+}
+
+}
+
+</script>
+<!-- ========================= -->
+<!-- OUR MEMORIES -->
+<!-- ========================= -->
+
+<section id="memories">
+
+<h1 class="title">📸 Our Beautiful Memories ❤️</h1>
+
+<p class="subtitle">
+Every picture tells a story... every smile reminds me of you.
+</p>
+
+<div class="gallery">
+
+<div class="photo"><img src="photo1.jpg"></div>
+<div class="photo"><img src="photo2.jpg"></div>
+<div class="photo"><img src="photo3.jpg"></div>
+<div class="photo"><img src="photo4.jpg"></div>
+<div class="photo"><img src="photo5.jpg"></div>
+<div class="photo"><img src="photo6.jpg"></div>
+<div class="photo"><img src="photo7.jpg"></div>
+<div class="photo"><img src="photo8.jpg"></div>
+<div class="photo"><img src="photo9.jpg"></div>
+<div class="photo"><img src="photo10.jpg"></div>
+
+</div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- LOVE STORY -->
+<!-- ========================= -->
+
+<section class="timeline">
+
+<h1 class="title">❤️ Our Love Story ❤️</h1>
+
+<div class="box">
+
+<h2>🏫 2 July 2019</h2>
+
+<p>
+The first time I saw you in school...
+I never knew one day
+you would become my whole world.
+</p>
+
+</div>
+
+<div class="box">
+
+<h2>📱 Instagram</h2>
+
+<p>
+One small message...
+One beautiful beginning...
+A simple "Hi"
+changed my life forever.
+</p>
+
+</div>
+
+<div class="box">
+
+<h2>💖 12 April 2025</h2>
+
+<p>
+
+The most beautiful chapter
+of my life started.
+
+The day I got
+my favourite person forever.
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<style>
+
+#memories{
+
+padding:100px 20px;
+
+background:#120015;
+
+text-align:center;
+
+}
+
+.title{
+
+font-size:55px;
+
+font-family:'Great Vibes',cursive;
+
+color:#ff80bf;
+
+margin-bottom:15px;
+
+}
+
+.subtitle{
+
+font-size:18px;
+
+margin-bottom:50px;
+
+opacity:.9;
+
+}
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+max-width:1200px;
+
+margin:auto;
+
+}
+
+.photo{
+
+overflow:hidden;
+
+border-radius:20px;
+
+box-shadow:0 0 25px hotpink;
+
+transition:.5s;
+
+}
+
+.photo img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.photo:hover{
+
+transform:scale(1.05);
+
+}
+
+.photo:hover img{
+
+transform:scale(1.15);
+
+}
+
+.timeline{
+
+padding:120px 20px;
+
+background:linear-gradient(#20001d,#35002c);
+
+}
+
+.box{
+
+background:rgba(255,255,255,.08);
+
+padding:30px;
+
+margin:35px auto;
+
+max-width:800px;
+
+border-radius:20px;
+
+backdrop-filter:blur(12px);
+
+box-shadow:0 0 20px rgba(255,105,180,.4);
+
+transition:.4s;
+
+}
+
+.box:hover{
+
+transform:translateY(-8px);
+
+}
+
+.box h2{
+
+color:#ff9ccf;
+
+margin-bottom:15px;
+
+}
+
+.box p{
+
+line-height:35px;
+
+font-size:18px;
+
+}
+
+</style>
+<!-- ========================= -->
+<!-- LETTER FROM MY HEART -->
+<!-- ========================= -->
+
+<section id="letter">
+
+<h1 class="title">💌 A Letter From My Heart ❤️</h1>
+
+<div class="letter">
+
+<p>
+
+My Dearest Kanika,
+
+Happy Birthday meri jaan... ❤️
+
+Pata hai...
+
+Kabhi kabhi main sochta hoon...
+
+Ki agar us din...
+
+2 July 2019 ko...
+
+Maine tumhe school mein na dekha hota...
+
+To shayad meri zindagi itni khoobsurat kabhi na hoti.
+
+Us waqt mujhe bilkul bhi nahi pata tha...
+
+Ki ek din tum meri duniya ban jaogi.
+
+Phir Instagram par maine tumhe pehla message kiya...
+
+Sach kahun...
+
+Us message ke saath maine apna dil bhi bhej diya tha.
+
+Aur phir...
+
+12 April 2025...
+
+Ye sirf ek date nahi thi.
+
+Ye meri life ka sabse beautiful day tha.
+
+Us din mujhe meri favourite person mil gayi.
+
+Kanika...
+
+Tum meri smile ho...
+
+Meri peace ho...
+
+Meri strength ho...
+
+Meri happiness ho.
+
+Mujhe tumhari smile bahut pasand hai.
+
+Tumhari aankhon mein mujhe apna future dikhta hai.
+
+Aur sabse zyada...
+
+Tumhari care...
+
+Jis tarah tum meri fikr karti ho...
+
+Wo mujhe har din feel karata hai ki main duniya ka sabse lucky ladka hoon.
+
+Tumhare aane ke baad...
+
+Main pehle se zyada khush hoon.
+
+Better hoon.
+
+Tum meri life ka support system ho.
+
+Kabhi kabhi mujhe lagta hai...
+
+Main words mein kabhi bata hi nahi paunga...
+
+Ki main tumse kitna pyaar karta hoon.
+
+Bas itna jaanta hoon...
+
+Har dua mein tum ho...
+
+Har sapne mein tum ho...
+
+Aur meri har khushi ki wajah tum ho.
+
+Main promise karta hoon...
+
+Chahe life mein kitni bhi problems aaye...
+
+Main hamesha tumhare saath khada rahunga.
+
+Tumhari smile ko kabhi kam nahi hone dunga.
+
+Aur har birthday tumhara isse bhi zyada special banaunga.
+
+Happy Birthday,
+
+My Princess...
+
+My Home...
+
+My Favourite Person...
+
+My Forever...
+
+❤️
+
+I Love You Infinity ♾️
+
+Forever Yours,
+
+Abhay ❤️
+
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="love">
+
+<h1 class="title">
+
+❤️ Things I Love About You ❤️
+
+</h1>
+
+<div class="cards">
+
+<div>💖 Your Love</div>
+
+<div>😊 Your Smile</div>
+
+<div>👀 Your Eyes</div>
+
+<div>🤗 Your Care</div>
+
+<div>🥹 Your Innocence</div>
+
+<div>🌍 Everything About You</div>
+
+</div>
+
+</section>
+
+
+
+<style>
+
+#letter{
+
+padding:100px 25px;
+
+background:#160016;
+
+}
+
+.letter{
+
+max-width:900px;
+
+margin:auto;
+
+background:rgba(255,255,255,.08);
+
+padding:45px;
+
+border-radius:25px;
+
+line-height:42px;
+
+font-size:20px;
+
+backdrop-filter:blur(12px);
+
+box-shadow:0 0 30px hotpink;
+
+}
+
+#love{
+
+padding:100px 20px;
+
+background:#220022;
+
+text-align:center;
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+gap:25px;
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+.cards div{
+
+padding:35px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,.1);
+
+font-size:24px;
+
+transition:.4s;
+
+box-shadow:0 0 20px rgba(255,105,180,.5);
+
+}
+
+.cards div:hover{
+
+transform:scale(1.08);
+
+background:#ff4f8a;
+
+}
+
+</style>
+<!-- ========================= -->
+<!-- FINAL SURPRISE -->
+<!-- ========================= -->
+
+<section id="final">
+
+<h1 class="title">🌍 I Love You In Many Languages ❤️</h1>
+
+<div class="languages">
+
+<span>I Love You 🇬🇧</span>
+<span>Je T'aime 🇫🇷</span>
+<span>Te Amo 🇪🇸</span>
+<span>Ti Amo 🇮🇹</span>
+<span>Ich Liebe Dich 🇩🇪</span>
+<span>Eu Te Amo 🇵🇹</span>
+<span>愛してる 🇯🇵</span>
+<span>사랑해 🇰🇷</span>
+<span>我爱你 🇨🇳</span>
+<span>Я тебя люблю 🇷🇺</span>
+<span>أحبك 🇸🇦</span>
+<span>मैं तुमसे प्यार करता हूँ 🇮🇳</span>
+
+</div>
+
+<h2 class="end">
+❤️ ...and in every language, my heart still chooses only one name...
+<br><br>
+KANIKA ❤️
+</h2>
+
+<button onclick="showSurprise()" class="btn">
+🎁 One Last Surprise
+</button>
+
+<div id="surprise">
+
+<h1>🎂 Happy Birthday My Princess ❤️</h1>
+
+<p>
+
+I don't know what the future holds...
+
+But I know one thing...
+
+No matter what happens...
+
+You'll always have a special place in my heart.
+
+Thank you for loving me.
+
+Thank you for caring for me.
+
+Thank you for becoming my happiness.
+
+I Love You Forever ♾️
+
+</p>
+
+<h2>
+
+Forever Yours ❤️
+
+<br>
+
+Abhay
+
+</h2>
+
+</div>
+
+</section>
+
+
+<canvas id="fireworks"></canvas>
+
+<style>
+
+#final{
+
+padding:120px 20px;
+
+background:linear-gradient(#140012,#000);
+
+text-align:center;
+
+}
+
+.languages{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:15px;
+
+margin:40px auto;
+
+max-width:1100px;
+
+}
+
+.languages span{
+
+background:#ff3c87;
+
+padding:12px 20px;
+
+border-radius:30px;
+
+box-shadow:0 0 15px hotpink;
+
+}
+
+.end{
+
+margin:60px 0;
+
+font-size:34px;
+
+line-height:55px;
+
+color:#ffb6d8;
+
+}
+
+#surprise{
+
+display:none;
+
+margin-top:50px;
+
+padding:40px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:25px;
+
+box-shadow:0 0 35px hotpink;
+
+font-size:22px;
+
+line-height:40px;
+
+animation:fade 2s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:scale(.8);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+}
+
+canvas{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+}
+
+</style>
+
+
+<script>
+
+function showSurprise(){
+
+document.getElementById("surprise").style.display="block";
+
+launchFireworks();
+
+}
+
+
+const canvas=document.getElementById("fireworks");
+
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+
+canvas.height=window.innerHeight;
+
+let particles=[];
+
+function launchFireworks(){
+
+for(let i=0;i<150;i++){
+
+particles.push({
+
+x:canvas.width/2,
+
+y:canvas.height/2,
+
+dx:(Math.random()-0.5)*10,
+
+dy:(Math.random()-0.5)*10,
+
+life:100
+
+});
+
+}
+
+animate();
+
+}
+
+function animate(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+particles.forEach((p,index)=>{
+
+ctx.beginPath();
+
+ctx.arc(p.x,p.y,3,0,Math.PI*2);
+
+ctx.fillStyle=`hsl(${Math.random()*360},100%,60%)`;
+
+ctx.fill();
+
+p.x+=p.dx;
+
+p.y+=p.dy;
+
+p.life--;
+
+if(p.life<=0){
+
+particles.splice(index,1);
+
+}
+
+});
+
+if(particles.length>0){
+
+requestAnimationFrame(animate);
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
+						
